@@ -1,6 +1,5 @@
 # The-Nurse-Millionaire-Project
 🩺
-The Nurse Millionaire Projec
 BUILDING WEALTH. DOCUMENTING EVERYTHING.
 	•	My Story
 	•	Blog
